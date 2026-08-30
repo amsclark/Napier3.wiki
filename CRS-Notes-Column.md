@@ -31,15 +31,18 @@ These say the row's balances are grouped more coarsely than the columns
 suggest. **In every one of them the ICOS total in column U is correct.** If all
 you need is what the client owes on the case, take column U and stop reading.
 
-### "COSTS did not add up against the itemization, so that balance is ICOS's category total rather than a per-fee breakdown..."
+### "[ICOS CATEGORY] did not add up against the itemization, so that balance is ICOS's category total rather than a per-fee breakdown..."
 
-ICOS gives fees two ways: a five-line summary at the top, and an itemized list
-underneath. Napier adds up the itemization and checks it against the summary.
+ICOS displays fees two ways on a case's financial summary page: a five-line
+summary at the top that lists the categories (COSTS, FINE, SURCHARGE,
+RESTITUTION, OTHER), and an itemized fee list underneath. Napier adds up the itemization and checks it against the summary.
 When they don't match for a category, Napier trusts the summary and puts that
 category's whole balance in one column instead of splitting it.
 
-The sentence names the categories it happened to, and if a balance ended up in
-MISCELLANEOUS, it says so. It ends one of two ways:
+The sentence names the categories it happened to (it can be any of the five,
+and more than one), and if a balance ended up in MISCELLANEOUS (column O), it
+says so. A category that is paid in full is not named: there was nothing to
+place, so there is nothing to warn about. It ends one of two ways:
 
 - "...**The rest of the row is fee by fee** and the ICOS total is still right."
   Only the named categories are lumped. Everything else on the row split
