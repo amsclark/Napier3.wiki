@@ -211,16 +211,15 @@ registration hold. Plenty of city ordinances mirror chapter 321, and if this
 one does, the licence consequence is real and the sheet is currently saying
 "Registration only".
 
-### "This case is adjudicated under more than 12 statutes and the expungement sheet only screens the first 12. The rest (STATUTES) have to be checked by hand against 901C.2."
+### "This case is adjudicated under more than 12 statutes and the expungement sheet only screens the first 12. The rest (STATUTES) have to be checked by hand against 901C.3."
 
 The expungement sheet has twelve slots for statutes and this case has more than
 twelve. The extras are named in the note.
 
-**What to do:** add the extra statutes to column F ("Adjudicated Statutory
-Reference"), separating each individual code cite with a semicolon, no space.
-Then make sure to consider all of the statutes when completing the expungement
-analysis. Any one of them could be a disqualifier, and the sheet has not
-looked at them.
+**What to do:** add any extra statutes to column F ("Adjudicated Statutory
+Reference"). Make sure to separate each individual code cite with a semicolon,
+no space. Then make sure to consider all of the statutes when completing a
+901C.3 analysis.
 
 ### "CODE is in no formula in this Lite workbook. The eligibility answers on this row are the ones the full CRS gives; what Lite has no sheet for is sorting this case's debt as dischargeable or exempt. Build it on the full CRS if you need that."
 
