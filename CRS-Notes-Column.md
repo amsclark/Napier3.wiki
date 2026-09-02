@@ -260,19 +260,19 @@ case is your client's before using it. Common names are the risk here.
 
 ## Quick reference
 
-| If the note is about | Column U (total) | The fee columns | The analysis sheets |
-|---|---|---|---|
-| Any of the money notes | Correct | Coarser or estimated | Fine |
-| "Treat these as assessed rather than owed" | Correct | May include paid amounts | Fine |
-| OTH / unrecognised disposition | Correct | Fine | Disagree with each other, check ICOS |
-| Empty column G / case status only | Correct | Fine | Show a pending charge that may not exist |
-| Pending case, column D blank | Correct | Fine | SOL is wrong, expungement is right |
-| JUV on an adult case number | Correct | Fine | Bankruptcy and exemptions may be wrong |
-| Several disposition dates | Correct | Fine | Expungement right, check SOL by hand |
-| Ordinance charge, column H blank | Correct | Fine | LICENSE-REGIS says "Registration only" without checking |
-| More than 12 statutes | Correct | Fine | Expungement screened only the first 12 |
-| Lite: code in no formula | Correct | Fine | Eligibility answers right; debt not sorted, use full CRS for that |
-| Filed under / DOB-Unknown | Correct | Fine | Fine, but confirm it's your client |
+| If the note is about | Column U (total) | The fee columns | The analysis sheets | What to do |
+|---|---|---|---|---|
+| Any of the money notes | Correct | Coarser or estimated | Fine | Use column U. Check ICOS or ask for an accounting if a specific fee matters |
+| "Treat these as assessed rather than owed" | Correct | May include paid amounts | Fine | Check ICOS or ask the clerk for an accounting of the current balance |
+| OTH / unrecognised disposition | Correct | Fine | Disagree with each other | Check ICOS for the correct disposition. Send the status wording to Alex |
+| Empty column G / case status only | Correct | Fine | Show a pending charge that may not exist | Check ICOS for the case status and change the disposition code in column G if clear. Send the status wording to Alex.<br>- If "OLD CHARGE CODE" or "CLOSED": OTH dispo code + pull the file<br>- If "TRANSFERRED" or "CHANGE OF VENUE": TNSF dispo code<br>- If OTH + court debt: bankruptcy, exemptions and SOL are not reliable; ask for an accounting or the file |
+| Pending case, column D blank | Correct | Fine | SOL is wrong, expungement is right | Look up the status of the case on ICOS; add upcoming hearing dates and warrant info to the notes column |
+| JUV on an adult case number | Correct | Fine | Bankruptcy and exemptions may be wrong | Check ICOS. If it is an adult case, change JUV to GTR in column G. If there is court debt, verify discharge eligibility |
+| Several disposition dates | Correct | Fine | Expungement right | Check SOL by hand to make sure all debt is past 20 years |
+| Ordinance charge, column H blank | Correct | Fine | LICENSE-REGIS says "Registration only" without checking | Manually fill out column H for local ordinance convictions with debt |
+| More than 12 statutes | Correct | Fine | Expungement screened only the first 12; won't analyze 901C.3 eligibility for the entire case | Manually fill in the missing statutory references |
+| Lite: code in no formula | Correct | Fine | Eligibility answers right; debt not sorted | Use the full CRS if you need the debt sorted as dischargeable or exempt |
+| Filed under / DOB-Unknown | Correct | Fine | Fine | If it is a criminal case, or a case with court debt, ask the client if it is their case |
 
 ## When to send something back to Alex
 
